@@ -1,10 +1,14 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
-  <img src="assets/contributions-light.svg" width="100%" alt="Aimrane Essakhi: contribution graph for the last year">
-</picture>
+### I build web applications end to end, from the interface down to the database.
 
-I build for the web in TypeScript, with Node behind and the browser in front.
+I'm a developer based in Morocco, working mostly in TypeScript. Most of what I ship lives in private repositories, so the public ones on this page are mostly older work and don't show what I do today.
 
-Based in Morocco.
+**What I work with**
 
-<sub>The graph is redrawn daily by a workflow in this repository.</sub>
+- **Interface:** React, Next.js, Tailwind CSS
+- **API:** Node.js, NestJS, Prisma
+- **Data:** PostgreSQL, Supabase
+- **Tests:** Vitest, Playwright
+
+Earlier on I wrote Java, PHP, C#, Dart and Python.
+
+**Reach me** on [LinkedIn](https://www.linkedin.com/in/aimrane-essakhi).
