@@ -1,0 +1,11 @@
+{
+  "name": "profile-readme",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node scripts/build.ts"
+  }
+}
